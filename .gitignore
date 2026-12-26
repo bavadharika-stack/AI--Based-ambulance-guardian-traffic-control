@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Old copies
+code_backup_*/
+data_backup/
+github_upload/
+*.bak
+
+# Written by every run; only the results and the road shape are kept
+logs/
+data/*
+!data/run_summary.csv
+!data/road_map.json
